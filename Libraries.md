@@ -6,5 +6,5 @@
 * [React-Test-Renderer](https://www.npmjs.com/package/react-test-renderer) : Used to render JavaScript without using React-Dom. This is needed for some of the buttons created throughout the application.
 * [React-Router-Dom](https://github.com/ReactTraining/react-router#readme) : Helps to allow DOMs to be used with React Router
 * [Webpack](https://webpack.github.io/) : Used by React-Router-Dom
-*[React-Bootstrap](https://react-bootstrap.github.io/) : Used to help with UI creation along with React.
+* [React-Bootstrap](https://react-bootstrap.github.io/) : Used to help with UI creation along with React.
 * [Enzyme](https://enzymejs.github.io/enzyme/) : Testing library for React component used in the initial development stages.
