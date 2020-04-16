@@ -1,6 +1,6 @@
 The application is split up into different components described in the [application directory](https://github.com/catiel/Breaking-Democracy/tree/master/application).
 # React Calendar
-This is a portion of the original code created by the GitHub user [moodydev](https://github.com/moodydev/react-calendar). The code we changed is described in the Calendar component which is in [/application/src/Components/Calendar](https://github.com/catiel/Breaking-Democracy/tree/master/application/src/Components/Calendar).
+This is a portion of the original code created by the GitHub user [moodydev](https://github.com/moodydev/react-calendar). The code we changed is described in the Calendar component which is in [/application/src/Components/Calendar](https://github.com/catiel/Breaking-Democracy/tree/master/application/src/Components/Calendar). For more information please refer to the [Calendar Component Wiki Page](https://github.com/catiel/Breaking-Democracy/wiki/Calendar)
 # Public Folder
 Used by react to have the HTML components needed to create the website.
 
