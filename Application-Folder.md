@@ -5,7 +5,7 @@ This is a portion of the original code created by the GitHub user [moodydev](htt
 Used by react to have the HTML components needed to create the website.
 
 # src Folder
-Described in the src wiki page
+Described in the [src Folder Wiki Page](https://github.com/catiel/Breaking-Democracy/wiki/src-Folder)
 
 # Other Files
 * ignore.env:  A file used to help with installation process when INSTALL.ps1 is ran in the root directory
