@@ -11,6 +11,7 @@ Holds the different minigames a user can encounter from clicking on a calendar e
 # Other Files
 * CalendarUI.css: Adds CSS elements to the HTML and Javascript in Calendar.js and EventPopup.js.
 * Calendar.js: Holds the functionality for the calendar component such as rendering the calendar and events. The calendar also allows the user to click on events to start mini-games.
+* CalendarApp.js: Renders the Calendar Component
 * Calendar.test.js: Testing using for Calendar.js.
 * Event.js: Represents an event in the calendar. This is where users will be able to start mini-games and influence candidates.
 * EventList.json: Holds all the events possible in the game. To add a new event simply append another event to the end in the following syntax: `"ID NUMBER": {"id": ID NUMBER, "day": DAY OF EVENT, "month": MONTH OF EVENT, "year": YEAR OF EVENT, "message": DESCRIPTION OF EVENT, "status": 4}`. The status is set to 4 to initially set the event to locked. When the event is in the 2 week period the user is in then the event will be unlocked.
