@@ -2,10 +2,10 @@ The src folder holds all the main code created by the team for the application.
 
 # Components
 React separates different objects into components. In the case of the application, we have the following components:
-1. Calendar
-2. Echo
-3. Map
-4. Timeline
+1. [Calendar](https://github.com/catiel/Breaking-Democracy/wiki/Calendar)
+2. [Echo](https://github.com/catiel/Breaking-Democracy/wiki/Echo)
+3. [Map](https://github.com/catiel/Breaking-Democracy/wiki/Map)
+4. [Timeline](https://github.com/catiel/Breaking-Democracy/wiki/Timeline)
 
 To switch between the components the MainPage.js uses the library React Router to switch between each components.
 
