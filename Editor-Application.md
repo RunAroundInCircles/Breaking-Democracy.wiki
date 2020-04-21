@@ -17,6 +17,6 @@ To add a new JSON object to a given file first click on the tab of the file you 
 ## How to edit an object in the file
 To edit a given JSON object click on the tab of the file you would like to edit. Then scroll until you have found the row with the data you would like to edit. Once you have finished your edits hit the Save File button.
 
-** Please note that the files will not be saved if the Save File button is not clicked.**
+**Please note that the files will not be saved if the Save File button is not clicked.**
 
 
