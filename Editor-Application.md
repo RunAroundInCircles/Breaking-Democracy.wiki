@@ -1,0 +1,22 @@
+# Description
+The editor application allows a developer to update various JSONs throughout the application.
+
+![EditorApplication.png](https://github.com/catiel/Breaking-Democracy/tree/master/Screenshots/editor.)
+
+# Files Edited
+The following JSONs can be edited with the tabs of their respective components:
+1. Event tab edits EventList.json
+2. Situations tab edits Situations.json
+3. Echo tab edits echo.json
+4. Email tab edits EmailList.json
+
+# How to edit the files
+## How to add a new object into the file
+To add a new JSON object to a given file first click on the tab of the file you would like to edit. Then scroll to the bottom of the grid and replace the default values in the line marked with a * with the values you would like. Once you have finished your edits click the Save File button.
+
+## How to edit an object in the file
+To edit a given JSON object click on the tab of the file you would like to edit. Then scroll until you have found the row with the data you would like to edit. Once you have finished your edits hit the Save File button.
+
+** Please note that the files will not be saved if the Save File button is not clicked.**
+
+
