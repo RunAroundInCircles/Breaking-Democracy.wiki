@@ -1,0 +1,1 @@
+The Intro component is responsible for displaying the introduction video to the player once the page initially loads.
