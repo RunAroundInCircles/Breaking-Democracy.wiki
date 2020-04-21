@@ -7,6 +7,7 @@ React separates different objects into components. In the case of the applicatio
 3. [Map](https://github.com/catiel/Breaking-Democracy/wiki/Map)
 4. [Timeline](https://github.com/catiel/Breaking-Democracy/wiki/Timeline)
 5. [Email](https://github.com/catiel/Breaking-Democracy/wiki/Email)
+6. [Intro]
 
 To switch between the components the MainPage.js uses the library React Router to switch between each components.
 
