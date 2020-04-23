@@ -28,6 +28,7 @@ Holds all images and maps used in the creation of the game.
 * MainPage.js: Holds all data shared between components. To switch between components MainPage uses React Router which allows the user to click on buttons to switch to different components. Please see the Component section for more information.
 * MainPage.test.js: Testing using for MainPage.js.
 * Intro.js: Implements the Intro component to display the introduction video to the player once the page is loaded.
+* Intro.test.js: Testing for Intro.js
 * index.css: Adds CSS elements to the HTML and Javascript in index.js.
 * index.js: Used by React and React-Dom to start the application
 * serviceWorker.js: Helps with loading the application and created by react to improve performance.
