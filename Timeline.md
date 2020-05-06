@@ -1,5 +1,7 @@
 The Timeline folder holds all the information used for the Timeline component. The Timeline component records all events completed by the user. To see more information on events please refer to [User Documentation](https://github.com/catiel/Breaking-Democracy/blob/master/UserDocumentation.docx) and the [Calendar Component Wiki Page ](https://github.com/catiel/Breaking-Democracy/wiki/Calendar).
 
+![timeline](https://github.com/catiel/Breaking-Democracy/blob/Nick/Screenshots/Timeline.png)
+
 # __snapshots__
 * Holds snapshot testing for Timeline.
 
