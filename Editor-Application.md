@@ -1,7 +1,7 @@
 # Description
 The editor application allows a developer to update various JSONs throughout the application.
 
-![EditorApplication.png](https://github.com/catiel/Breaking-Democracy/tree/master/Screenshots/editor.)
+![EditorApplication.png](https://github.com/catiel/Breaking-Democracy/blob/master/Screenshots/EditorApplication.png)
 
 # Files Edited
 The following JSONs can be edited with the tabs of their respective components:
