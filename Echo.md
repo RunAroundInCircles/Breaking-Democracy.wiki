@@ -1,5 +1,5 @@
 The Echo folder holds all the information used for the Echo component. The Echo component is similar to other social medias where the player will see how their actions change the opinions of voters and other information during the election.
-
+![echo page](https://github.com/catiel/Breaking-Democracy/blob/Nick/Screenshots/echo.PNG)
 # __snapshots__
 * Holds snapshot testing for Echo.
 
