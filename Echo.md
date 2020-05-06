@@ -9,5 +9,5 @@ The Echo folder holds all the information used for the Echo component. The Echo 
 * EchoApp.js: Renders the Echo Component.
 * Echo.test.js: Testing using for Echo.js.
 * EchoList.js: Renders each Echo post and creates a post on the Echo Component. 
-* echo.json: Holds all the echoes possible in the game. To add a new echo simply append another event to the end in the following syntax: `{"body": MESSAGE, "name": TOPIC OF POST, "at": SENDER ,"time": TIME OF POST},`.  The file can also be edited using the [Editor Application](https://github.com/catiel/Breaking-Democracy/wiki/Editor-Application)
+* echo.json: Holds all the echoes possible in the game. To add a new echo simply append another event to the end in the following syntax: `{"body": MESSAGE, "name": TOPIC OF POST, "at": SENDER ,"time": TIME OF POST, "currentSprint" THE 2 WEEK INTERVAL THE ECHO WILL APPEAR IN},`.  The file can also be edited using the [Editor Application](https://github.com/catiel/Breaking-Democracy/wiki/Editor-Application)
 * echoUI.css: Adds CSS elements to the HTML and Javascript in echo.js.
