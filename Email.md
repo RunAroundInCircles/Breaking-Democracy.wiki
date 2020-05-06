@@ -1,5 +1,7 @@
 The Email folder holds all the information used for the Email component. The Email component gives the player instructions on what to do next and will add more story as the player progresses.
 
+![email](https://github.com/catiel/Breaking-Democracy/blob/Nick/Screenshots/email.PNG)
+
 # __snapshots__
 * Holds snapshot testing for Email.
 
