@@ -9,6 +9,7 @@ The following JSONs can be edited with the tabs of their respective components:
 2. Situations tab edits Situations.json
 3. Echo tab edits echo.json
 4. Email tab edits EmailList.json
+5. Quiz Questions tab edits codingChallenges.json 
 
 # How to edit the files
 ## How to add a new object into the file
