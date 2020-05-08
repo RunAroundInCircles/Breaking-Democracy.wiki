@@ -1,6 +1,6 @@
 The Map folder holds all the information used for the Map component. The Map component shows the user how the election is progressing.
 
-![map](https://github.com/catiel/Breaking-Democracy/blob/Nick/Screenshots/CountryMap.png)
+![map](https://github.com/catiel/Breaking-Democracy/blob/master/Screenshots/CountryMap.png)
 
 # __snapshots__
 * Holds snapshot testing for Map.
