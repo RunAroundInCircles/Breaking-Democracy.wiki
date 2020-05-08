@@ -14,6 +14,8 @@ The following JSONs can be edited with the tabs of their respective components:
 4. Email tab edits EmailList.json
 5. Quiz Questions tab edits codingChallenges.json 
 
+The following PNG is edited using the Change Desktop Button: [/application/src/Resources/Title_Computer.png](https://github.com/catiel/Breaking-Democracy/blob/master/application/src/Resources/Title_Computer.png)
+
 # How to edit the files
 ## How to add a new object into the file
 To add a new JSON object to a given file first click on the tab of the file you would like to edit. Then scroll to the bottom of the grid and replace the default values in the line marked with a * with the values you would like. Once you have finished your edits click the Save File button.
