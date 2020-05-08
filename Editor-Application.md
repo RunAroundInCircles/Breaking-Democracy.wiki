@@ -21,7 +21,7 @@ The following PNG is edited using the Change Desktop Button: [/application/src/R
 To add a new JSON object to a given file first click on the tab of the file you would like to edit. Then scroll to the bottom of the grid and replace the default values in the line marked with a * with the values you would like. Once you have finished your edits click the Save File button.
 
 ## How to edit an object in the file
-To edit a given JSON object click on the tab of the file you would like to edit. Then scroll until you have found the row with the data you would like to edit. Once you have finished your edits to the specific file hit the Save File button. Also note that the Save File Button must be clicked Save on each individual Tab or all changes will not be saved.
+To edit a given JSON object click on the tab of the file you would like to edit. Then scroll until you have found the row with the data you would like to edit. Once you have finished your edits to the specific file hit the Save File button. Also note that the Save File Button must be clicked on each individual tab or all changes will not be saved.
 
 
 For more information on how to add a Desktop Image or other functionality please refer to the [UI Testing Documentation](https://github.com/catiel/Breaking-Democracy/blob/master/Editor%20Application%20UI%20Tests.docx)
