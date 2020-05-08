@@ -1,5 +1,8 @@
 # Description
 The editor application allows a developer to update various JSONs throughout the application.
+The Editor Application.exe can be found in [The Edit Components Application Folder](https://github.com/catiel/Breaking-Democracy/tree/master/Edit%20Components%20Application)
+
+**Note: The Editor Application must be ran on the Web Server that is running the game to be able to edit the files.**
 
 ![EditorApplication.png](https://github.com/catiel/Breaking-Democracy/blob/master/Screenshots/EditorApplication.png)
 
@@ -17,6 +20,9 @@ To add a new JSON object to a given file first click on the tab of the file you 
 
 ## How to edit an object in the file
 To edit a given JSON object click on the tab of the file you would like to edit. Then scroll until you have found the row with the data you would like to edit. Once you have finished your edits hit the Save File button.
+
+
+For more information on how to add a Desktop Image or other functionality please refer to the [UI Testing Documentation](https://github.com/catiel/Breaking-Democracy/blob/master/Editor%20Application%20UI%20Tests.docx)
 
 **Please note that the files will not be saved if the Save File button is not clicked.**
 
